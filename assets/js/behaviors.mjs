@@ -1,5 +1,5 @@
 // Atelier Suflé: page behaviours (music staff with flute samples, header progress and active
-// section, copy email, mobile booking bar, contact form). initBehaviors() can run again after the
+// section, mobile booking bar, contact form). initBehaviors() can run again after the
 // page body is re-rendered (live content or admin edit mode); it cleans up what it set before.
 
 const $ = id => document.getElementById(id);
@@ -157,15 +157,6 @@ export function initBehaviors(I, root = '', { edit = false } = {}) {
       setTimeout(() => { playing = false; showReward('rw.listen'); }, (beat * BEAT + 0.6) * 1000);
     });
   }
-
-  // Copy email
-  const copy = $('copy');
-  if (copy) copy.addEventListener('click', () => {
-    const email = $('email');
-    const done = () => { copy.textContent = I['contact.copied']; setTimeout(() => { copy.textContent = I['contact.copy']; }, 1600); };
-    const select = () => { const r = document.createRange(); r.selectNodeContents(email); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
-    try { navigator.clipboard.writeText(email.textContent.trim()).then(done, select); } catch (e) { select(); }
-  });
 
   // Mobile booking bar: hidden while the contact section is visible
   const bar = $('mobile-cta');

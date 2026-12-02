@@ -3,7 +3,7 @@
 Website for **Atelier Suflé**: one-to-one flute lessons with Suhsuan Wang in Bonn, Köln and online, in English, German, Traditional and Simplified Chinese.
 
 - Fast static pages (good for Google), hosted free on GitHub Pages.
-- Built for one goal: visitors understand the offer in seconds and send Suhsuan an email (big **Email Suhsuan** button, or a 3-field form).
+- Built for one goal: visitors understand the offer in seconds and send Suhsuan a message through a 3-field form. Her email address is not shown on the pages (only in the Impressum, where German law requires it).
 - An **admin mode** on the site itself, invisible to visitors: Suhsuan opens it with the discreet **Admin** link in the footer (or `…/#admin`), logs in (Google or email) and changes texts, photos, lessons, news and sections without touching code.
 
 ## How it works
@@ -61,7 +61,7 @@ The values in `firebase-config.js` are public by design; the security rules deci
 ## Before going live
 
 1. **Impressum / Datenschutz**: replace every highlighted `[placeholder]` (postal address is required by law). The privacy policy already covers GitHub Pages, FormSubmit and Firebase (content and login); it is a starting point, not legal advice.
-2. **Contact form**: requests go to `hsuan41213@gmail.com` through [FormSubmit](https://formsubmit.co). The first submission sends Suhsuan a one-time confirmation link; she must click it.
+2. **Contact form**: requests go to Suhsuan's inbox through [FormSubmit](https://formsubmit.co). The first submission sends her a one-time confirmation link; she must click it. The confirmation email also gives a random form address: put it in `settings.formEndpoint` in `content/site.json` (e.g. `https://formsubmit.co/abc123…`) so the email no longer appears even in the page source.
 3. **Proofreading**: Suhsuan should read the German and Chinese texts (she can now fix them herself in admin mode).
 
 ## SEO checklist

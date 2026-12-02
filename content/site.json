@@ -8,7 +8,8 @@
   "email": "hsuan41213@gmail.com",
   "instagram": "https://www.instagram.com/ateliersufle.music/",
   "instagramHandle": "@ateliersufle.music",
-  "siteUrl": "https://atelier-sufle.com/"
+  "siteUrl": "https://atelier-sufle.com/",
+  "formEndpoint": ""
  },
  "sections": [
   {
@@ -200,10 +201,7 @@
    "photo.concert.alt": "Suhsuan Wang playing the flute in a chamber music concert",
    "contact.label": "Contact",
    "contact.title": "Book a <em>first lesson</em>",
-   "contact.lead": "Write a short email: who the lessons are for, their age and level. Suhsuan replies by email to arrange a first lesson.",
-   "contact.email": "Email",
-   "contact.copy": "Copy",
-   "contact.copied": "Copied",
+   "contact.lead": "Send a short message with the form below: who the lessons are for, their age and level. Suhsuan replies by email to arrange a first lesson.",
    "contact.insta": "Instagram",
    "contact.where": "Lessons in",
    "contact.places": "Bonn · Köln · Online",
@@ -228,7 +226,7 @@
    "f.send": "Send request",
    "f.sending": "Sending…",
    "f.thanks": "Thank you! Your request has been sent. Suhsuan will reply by email.",
-   "f.error": "Sorry, the request could not be sent. Please email hsuan41213@gmail.com directly.",
+   "f.error": "Sorry, the message could not be sent. Please try again in a moment, or write to Suhsuan on Instagram (@ateliersufle.music).",
    "err.name": "Please enter your name.",
    "err.email": "Please enter a valid email address.",
    "err.summary": "Please check the highlighted fields.",
@@ -246,9 +244,7 @@
    "news.more": "Read more",
    "nav.login": "Log in",
    "nav.admin": "Admin",
-   "contact.write": "Email Suhsuan",
-   "contact.subject": "Flute lessons – Atelier Suflé",
-   "contact.formTitle": "Or leave a short message here"
+   "contact.formTitle": "Send a message"
   },
   "de": {
    "meta.title": "Querflötenunterricht Bonn, Köln &amp; online | Atelier Suflé",
@@ -325,10 +321,7 @@
    "photo.concert.alt": "Suhsuan Wang spielt Flöte bei einem Kammermusikkonzert",
    "contact.label": "Kontakt",
    "contact.title": "Erste Stunde <em>anfragen</em>",
-   "contact.lead": "Schreiben Sie eine kurze E-Mail: für wen der Unterricht ist, Alter und Niveau. Suhsuan antwortet per E-Mail, um eine erste Stunde zu vereinbaren.",
-   "contact.email": "E-Mail",
-   "contact.copy": "Kopieren",
-   "contact.copied": "Kopiert",
+   "contact.lead": "Senden Sie eine kurze Nachricht über das Formular: für wen der Unterricht ist, Alter und Niveau. Suhsuan antwortet per E-Mail, um eine erste Stunde zu vereinbaren.",
    "contact.insta": "Instagram",
    "contact.where": "Unterricht in",
    "contact.places": "Bonn · Köln · Online",
@@ -353,7 +346,7 @@
    "f.send": "Anfrage senden",
    "f.sending": "Wird gesendet…",
    "f.thanks": "Vielen Dank! Ihre Anfrage wurde gesendet. Suhsuan antwortet Ihnen per E-Mail.",
-   "f.error": "Die Anfrage konnte leider nicht gesendet werden. Bitte schreiben Sie direkt an hsuan41213@gmail.com.",
+   "f.error": "Die Nachricht konnte leider nicht gesendet werden. Bitte versuchen Sie es gleich noch einmal oder schreiben Sie Suhsuan auf Instagram (@ateliersufle.music).",
    "err.name": "Bitte geben Sie Ihren Namen ein.",
    "err.email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
    "err.summary": "Bitte prüfen Sie die markierten Felder.",
@@ -371,9 +364,7 @@
    "news.more": "Mehr lesen",
    "nav.login": "Anmelden",
    "nav.admin": "Admin",
-   "contact.write": "E-Mail an Suhsuan",
-   "contact.subject": "Flötenunterricht – Atelier Suflé",
-   "contact.formTitle": "Oder hier eine kurze Nachricht hinterlassen"
+   "contact.formTitle": "Nachricht senden"
   },
   "zh-hant": {
    "meta.title": "波昂、科隆及線上長笛課程 | Atelier Suflé",
@@ -450,10 +441,7 @@
    "photo.concert.alt": "Suhsuan Wang 在室內樂音樂會中演奏長笛",
    "contact.label": "聯絡",
    "contact.title": "預約<em>第一堂課</em>",
-   "contact.lead": "寫一封簡短的電子郵件，說明上課對象、年齡與程度。Suhsuan 會以電子郵件回覆，安排第一堂課。",
-   "contact.email": "電子郵件",
-   "contact.copy": "複製",
-   "contact.copied": "已複製",
+   "contact.lead": "請透過下方表單留下簡短訊息，說明上課對象、年齡與程度。Suhsuan 會以電子郵件回覆，安排第一堂課。",
    "contact.insta": "Instagram",
    "contact.where": "上課地點",
    "contact.places": "波昂 · 科隆 · 線上",
@@ -478,7 +466,7 @@
    "f.send": "送出詢問",
    "f.sending": "傳送中……",
    "f.thanks": "謝謝！您的詢問已送出，Suhsuan 會以電子郵件回覆您。",
-   "f.error": "抱歉，詢問未能送出。請直接寫信至 hsuan41213@gmail.com。",
+   "f.error": "抱歉，訊息未能送出。請稍後再試一次，或在 Instagram（@ateliersufle.music）上聯絡 Suhsuan。",
    "err.name": "請輸入您的姓名。",
    "err.email": "請輸入有效的電子郵件地址。",
    "err.summary": "請檢查標示的欄位。",
@@ -496,9 +484,7 @@
    "news.more": "閱讀更多",
    "nav.login": "登入",
    "nav.admin": "管理",
-   "contact.write": "寫信給 Suhsuan",
-   "contact.subject": "長笛課程 – Atelier Suflé",
-   "contact.formTitle": "或在這裡留下簡短訊息"
+   "contact.formTitle": "傳送訊息"
   },
   "zh-hans": {
    "meta.title": "波恩、科隆及在线长笛课程 | Atelier Suflé",
@@ -575,10 +561,7 @@
    "photo.concert.alt": "Suhsuan Wang 在室内乐音乐会中演奏长笛",
    "contact.label": "联系",
    "contact.title": "预约<em>第一堂课</em>",
-   "contact.lead": "写一封简短的邮件，说明上课对象、年龄与程度。Suhsuan 会通过邮件回复，安排第一堂课。",
-   "contact.email": "电子邮箱",
-   "contact.copy": "复制",
-   "contact.copied": "已复制",
+   "contact.lead": "请通过下方表单留下简短信息，说明上课对象、年龄与程度。Suhsuan 会通过邮件回复，安排第一堂课。",
    "contact.insta": "Instagram",
    "contact.where": "上课地点",
    "contact.places": "波恩 · 科隆 · 在线",
@@ -603,7 +586,7 @@
    "f.send": "送出询问",
    "f.sending": "传送中……",
    "f.thanks": "谢谢！您的询问已送出，Suhsuan 会以电子邮箱回复您。",
-   "f.error": "抱歉，询问未能送出。请直接写信至 hsuan41213@gmail.com。",
+   "f.error": "抱歉，信息未能发送。请稍后再试一次，或在 Instagram（@ateliersufle.music）上联系 Suhsuan。",
    "err.name": "请输入您的姓名。",
    "err.email": "请输入有效的电子邮箱地址。",
    "err.summary": "请检查标示的栏位。",
@@ -621,9 +604,7 @@
    "news.more": "阅读更多",
    "nav.login": "登录",
    "nav.admin": "管理",
-   "contact.write": "写信给 Suhsuan",
-   "contact.subject": "长笛课程 – Atelier Suflé",
-   "contact.formTitle": "或在这里留下简短信息"
+   "contact.formTitle": "发送信息"
   }
  }
 }

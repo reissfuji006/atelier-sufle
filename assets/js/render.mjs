@@ -17,7 +17,7 @@ export const NOTE_NAMES = {
 // Section types an admin can add, move or hide. 'hero' is always first and not listed here.
 export const SECTION_TYPES = ['about', 'lessons', 'music', 'news', 'contact', 'custom'];
 // Strings the browser behaviours need.
-export const JS_KEYS = ['rw.listen', 'rw.bravo', 'contact.copy', 'contact.copied', 'f.send', 'f.sending',
+export const JS_KEYS = ['rw.listen', 'rw.bravo', 'f.send', 'f.sending',
   'f.thanks', 'f.error', 'err.summary', 'nav.login'];
 
 // ---------- Escaping and sanitising ----------
@@ -265,14 +265,12 @@ function contact(x, sec) {
         ${x.T('p', 'contact.label', 'class="label"')}
         ${x.T('h2', 'contact.title', 'id="contact-title"')}
         ${x.T('p', 'contact.lead', 'class="lead"')}
-        <a class="btn mail-btn" id="mail-btn" href="mailto:${esc(s.email)}?subject=${encodeURIComponent(x.raw('contact.subject').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&'))}"><svg aria-hidden="true" viewBox="0 0 20 16" width="20" height="16"><rect x="1" y="1" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m2 3 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>${x.html('contact.write')}</a>
         <dl class="info">
-          <div><dt>${x.html('contact.email')}</dt><dd><a id="email" href="mailto:${esc(s.email)}">${esc(s.email)}</a> <button class="copy" type="button" id="copy">${x.html('contact.copy')}</button></dd></div>
           <div><dt>${x.html('contact.insta')}</dt><dd><a href="${esc(s.instagram)}" target="_blank" rel="noopener">${esc(s.instagramHandle)}</a></dd></div>
           <div><dt>${x.html('contact.where')}</dt>${x.T('dd', 'contact.places')}</div>
         </dl>
       </div>
-      <form class="form" id="contact-form" action="https://formsubmit.co/${esc(s.email)}" method="POST" novalidate>
+      <form class="form" id="contact-form" action="${esc(s.formEndpoint || `https://formsubmit.co/${s.email}`)}" method="POST" novalidate>
         ${x.T('p', 'contact.formTitle', 'class="form-title"')}
         <p class="form-hint">${x.html('f.required')}</p>
         <div class="field-row">
@@ -398,7 +396,7 @@ export function renderHead(content, lang) {
     '@graph': [
       {
         '@type': 'MusicSchool', '@id': site + '#school', name: 'Atelier Suflé', description: plainTxt('meta.desc'),
-        url: canonical, image: site + 'assets/og-image.jpg', logo: site + 'assets/brand/logo-mark.png', email: content.settings.email,
+        url: canonical, image: site + 'assets/og-image.jpg', logo: site + 'assets/brand/logo-mark.png',
         areaServed: [{ '@type': 'City', name: 'Bonn' }, { '@type': 'City', name: 'Köln' }],
         availableLanguage: ['en', 'de', 'zh'], sameAs: [content.settings.instagram], founder: { '@id': site + '#suhsuan' }
       },
